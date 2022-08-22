@@ -1,4 +1,2 @@
-## About DotDocs & DotDocs.Core
-
 DotDocs is actually composed of two projects; itself [DotDocs or .Docs](https://github.com/Chase-William/.Docs) & it's brother [DotDocs.Core or .Docs.Core](https://github.com/Chase-William/.Docs.Core). Starting from the bottom of the tech stack, the purpose of `DotDocs.Core` is to extract, organize, and export all required information from *.NET* assemblies. Therefore, `DotDocs.Core` is a C# based project running *.NET 6.0* and depends heavily on reflection. Next, `DotDocs.Core` processes your project *(and it's sub-projects)* and exports all information to `JSON` files. `DotDocs` a *Node.js* application reads the `JSON` files and creates references to mimic Microsofts `System.Type` approach. Then lastly, `DotDocs` renders everything to markdown files while adhering to a configuration.
 
