@@ -4,8 +4,8 @@ A configuration file allows you to override the default rendering settings for C
 
 | Name | Description |
 | ---- | ----------- |
-| `external` | Makes docs helpful to those leveraging the library as a dependency |
-| `internal` | Makes docs helpful to those directly developing the library itself |
+| [`external`](https://github.com/Chase-William/.Docs/blob/main/configurations/external-perspective.json) | Makes docs helpful to those leveraging the library as a dependency |
+| [`internal`](https://github.com/Chase-William/.Docs/blob/main/configurations/internal-perspective.json) | Makes docs helpful to those directly developing the library itself |
 
 Depending the *perspective* you choose, you will be overriding that default config.
 
