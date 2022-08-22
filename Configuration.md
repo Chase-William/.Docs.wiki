@@ -1,5 +1,3 @@
-# How to use it
-
 A configuration file allows you to override the default rendering settings for Charp. Currently, there are two default rendering options for Charp.
 
 | Name | Description |
