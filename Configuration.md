@@ -1,4 +1,4 @@
-A configuration file allows you to override the default rendering settings for Charp. Currently, there are two default rendering options for Charp.
+A configuration file allows you to override the default rendering settings. Currently, there are two default rendering options.
 
 | Name | Description |
 | ---- | ----------- |
